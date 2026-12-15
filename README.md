@@ -109,6 +109,11 @@ change one of them if you use both.
 - **Files it creates:** only the panel's icon, once, in the mod's own storage folder (Windhawk removes it
   with the mod), and backups where you save them. The mod does not go online.
 
+### Community
+Join the **Windhawk Mods by Thiago** Discord server for news, help and to share your setup:
+
+**[Join on Discord](https://discord.gg/RVXwxDtMPS)**
+
 ---
 
 ## Português (Brasil)
@@ -213,3 +218,8 @@ PowerToys; troque um deles se usar os dois.
   tentativas.
 - **Arquivos que ele cria:** só o ícone do painel, uma vez, na pasta de armazenamento do próprio mod (o
   Windhawk apaga junto com o mod), e os backups onde você salvar. O mod não acessa a internet.
+
+### Comunidade
+Entre no servidor do Discord **Windhawk Mods by Thiago** para ver as novidades, tirar dúvidas e mostrar o seu desktop:
+
+**[Entrar no Discord](https://discord.gg/RVXwxDtMPS)**
