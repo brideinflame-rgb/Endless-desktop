@@ -88,6 +88,9 @@ off, every window comes back.
 | Win + Alt + arrows | Swap the window with its neighbor (smooth scrolling: ←/→ move its column, ↑/↓ change its width) |
 | Win + Ctrl + Shift + arrows | Smooth scrolling: ←/→ put the window into the next column or take it out, ↑/↓ move it within the column |
 | Win + Alt + Home | Rearrange everything |
+| Win + Ctrl + Alt + Shift + 1 / 2 / 3 | Save the current arrangement |
+| Win + Ctrl + Alt + 1 / 2 / 3 | Bring a saved arrangement back |
+| Win + Ctrl + Alt + P | Presentation mode: the view stays where it is |
 
 All of them can be changed in the panel (click one and press the new keys). If a combination is already
 registered by Windows or by another program (Win + Alt + ↑, for example), the mod takes it over while it
@@ -101,6 +104,13 @@ change one of them if you use both.
   window will be.
 - Each app's minimum size is respected; if a layout doesn't fit, the automatic one is used.
 - Drag a window edge to resize it in the grid; drop a window on another to swap them.
+- **Arrangements:** save up to three (coding, research, admin…) and bring them back later, also from the
+  tray menu. Windows are recognized by their program; programs that aren't open are skipped.
+- **Presentation mode** (Win + Ctrl + Alt + P or the tray menu): while screen sharing, the desktop doesn't
+  slide, so the audience doesn't see the view jump.
+- **Small windows** (*Grid*): set a size and anything smaller (Blip, mini players, pickers) floats instead
+  of taking a column. Secondary windows of an app (owned windows) can also join the grid if you want.
+- The mouse gesture key can be Alt, Win or Ctrl + Alt (*Mouse*), for apps that already use Alt + drag.
 - **If you also use AltSnap or AltDrag**, turn off *Mouse* here or change the gesture there.
 - **Endless Desktop is the new version of Adaptive Windows** (same mod, new name). Its settings are
   organized in a new way, so after updating from Adaptive Windows 1.0 they start from the defaults.
@@ -196,6 +206,9 @@ todas as janelas voltam.
 | Win + Alt + setas | Trocar a janela de lugar com a vizinha (rolagem contínua: ←/→ andam com a coluna, ↑/↓ mudam a largura) |
 | Win + Ctrl + Shift + setas | Rolagem contínua: ←/→ põem a janela na coluna vizinha ou a tiram dela, ↑/↓ a sobem ou descem na coluna |
 | Win + Alt + Home | Reorganizar tudo |
+| Win + Ctrl + Alt + Shift + 1 / 2 / 3 | Salvar o arranjo atual |
+| Win + Ctrl + Alt + 1 / 2 / 3 | Trazer de volta um arranjo salvo |
+| Win + Ctrl + Alt + P | Modo apresentação: a visão fica parada onde está |
 
 Todos podem ser trocados no painel (clique num deles e aperte as teclas novas). Se uma combinação já
 estiver registrada pelo Windows ou por outro programa (como Win + Alt + ↑), o mod a assume enquanto
@@ -210,6 +223,13 @@ PowerToys; troque um deles se usar os dois.
 - O tamanho mínimo de cada app é respeitado; se um layout não couber, o automático é usado.
 - Arraste a borda de uma janela para redimensioná-la na grade; solte uma janela sobre outra para
   trocá-las de lugar.
+- **Arranjos:** salve até três (programar, pesquisar, administrativo…) e traga de volta depois, também
+  pelo menu da bandeja. As janelas são reconhecidas pelo programa; programas fechados são pulados.
+- **Modo apresentação** (Win + Ctrl + Alt + P ou o menu da bandeja): ao compartilhar a tela, a área de
+  trabalho não desliza, e quem assiste não vê a visão pular.
+- **Janelas pequenas** (*Grade*): defina um tamanho e o que for menor (Blip, mini players, seletores) fica
+  solto em vez de ocupar uma coluna. Janelas secundárias de um app também podem entrar na grade se quiser.
+- A tecla dos gestos do mouse pode ser Alt, Win ou Ctrl + Alt (*Mouse*), para apps que já usam Alt + arrastar.
 - **Se você também usa o AltSnap ou o AltDrag**, desligue o *Mouse* aqui ou troque o gesto lá.
 - **O Endless Desktop é a nova versão do Adaptive Windows** (o mesmo mod, com outro nome). As
   configurações foram reorganizadas, então quem atualiza do Adaptive Windows 1.0 começa pelos padrões.
